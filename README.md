@@ -9,7 +9,7 @@ Analyze or transform faces using the action-specific image fields, then inspect 
 
 ## Current version and install source
 
-This source version is **0.1.3** and includes the Face Transform product icon. Check [GitHub Releases](https://github.com/AceDataCloud/FaceTransformComfyUI/releases) for the corresponding author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.2** is Flagged and **0.1.0** is Active; the author ZIP is not a Registry approval. Do not substitute the initial nightly selection for a verified stable release.
+This source version is **0.1.4** and includes the Face Transform product icon. Check [GitHub Releases](https://github.com/AceDataCloud/FaceTransformComfyUI/releases) for the corresponding author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.2** is Flagged and **0.1.0** is Active; the author ZIP is not a Registry approval. Do not substitute the initial nightly selection for a verified stable release.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/face-transform/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
