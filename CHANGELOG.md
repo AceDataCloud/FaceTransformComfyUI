@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 2026-12-02
+
+- Bundle the Face Transform product icon already used by the Registry card.
+- Distinguish the author ZIP from existing Registry versions and preserve the private-service access boundary.
+
 ## 0.1.1 — 2026-10-19
 
 - Service-first discovery and exact Ace Registry/source identity.
